@@ -101,7 +101,7 @@ DATABASES = {
     NetBox supports all PostgreSQL database options supported by the underlying Django framework. For a complete list of available parameters, please see [the Django documentation](https://docs.djangoproject.com/en/stable/ref/settings/#databases).
 
 !!! warning
-    The `ENGINE` parameter must specify a PostgreSQL-compatible database backend. If not defined, the default engine `django.db.backends.postgresql` will be used.
+    The `ENGINE` parameter must specify a PostgreSQL-compatible database backend such as `django.db.backends.postgresql`.
 
 ---
 

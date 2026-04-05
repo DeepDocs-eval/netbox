@@ -130,7 +130,7 @@ All required settings must be configured by the user. If a configuration paramet
     
     ```python
     from netbox.plugins import get_plugin_config
-    get_plugin_config('my_plugin', 'verbose_name')
+    get_plugin_config('foo_bar', 'baz')
     ```
 
 #### Important Notes About `django_apps`

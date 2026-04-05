@@ -33,5 +33,5 @@ The operational status of the virtual circuit. By default, the following statuse
 | Deprovisioning |
 | Decommissioned |
 
-!!! tip "Custom circuit statuses"
-    Additional circuit statuses may be defined by setting `Circuit.status` under the [`FIELD_CHOICES`](../../configuration/data-validation.md#field_choices) configuration parameter.
+!!! tip "Custom virtual circuit statuses"
+    Additional virtual circuit statuses may be defined by setting `VirtualCircuit.status` under the [`FIELD_CHOICES`](../../configuration/data-validation.md#field_choices) configuration parameter.
