@@ -7,11 +7,7 @@ A dictionary mapping keyword arguments to values, to be passed to `sentry_sdk.in
 The default configuration is shown below:
 
 ```python
-{
-    "sample_rate": 1.0,
-    "send_default_pii": False,
-    "traces_sample_rate": 0,
-}
+{}
 ```
 
 Additionally, `http_proxy` and `https_proxy` are set to the HTTP and HTTPS proxies, respectively, configured for NetBox (if any).
